@@ -1,1 +1,1 @@
-# .github
+![header](https://capsule-render.vercel.app/api?type=Venom&section=header&height=300&text=DASIS%20AI&fontAlignX=50&fontAlignY=45&color=timeGradient&fontSize=100&fontColor=333333&desc=AI로%20기업의%20혁신을%20주도합니다.)
