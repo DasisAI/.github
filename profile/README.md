@@ -7,7 +7,7 @@
 
 뽑을 사람은 줄고 숙련자의 노하우는 뒤를 이을 사람 없이 사라지고 있습니다.
 
-다크 팩토리가 불을 꺼도 라인이 도는 공장이라면 다크 오피스(Dark Office)는 사람이 퇴근한 뒤에도 AI 에이전트가 일을 이어 가는 사무실이고 거기서도 승인과 판단은 사람이 합니다. 데이시스에게는 아직 가는 길이고 지금은 에이전트가 반복 업무부터 맡아 밤에도 이어 갑니다.
+다크 팩토리가 불을 꺼도 라인이 도는 공장이라면 다크 오피스(Dark Office)는 사람이 퇴근한 뒤에도 AI 에이전트가 일을 이어 가는 사무실이고 거기서도 승인과 판단은 사람이 합니다. 데이시스도 아직 그 길을 가는 중입니다. 지금은 에이전트가 반복 업무부터 맡아 밤에도 일합니다.
 
 일할 사람이 줄어도 회사가 멈추지 않도록.
 
@@ -15,9 +15,9 @@
 
 **After the dark factory, the dark office.**
 
-DASIS AI builds an enterprise AI agent platform that learns how people work, and runs AI transformation (AX) projects for large and midsize companies. We are a tier-1 supplier to LG Electronics.
+DASIS AI builds an enterprise AI agent platform that learns how people work, and runs AI transformation (AX) projects for large and mid-sized companies. We are a tier-1 supplier to LG Electronics.
 
-The dark office is the dark factory's counterpart for desk work: AI agents carry routine work on after people go home, while approval and judgment stay with people. For us it is still the road ahead. Today our agents start with routine work and keep it going through the night.
+The dark office is the dark factory's counterpart for desk work: AI agents carry routine work on after people go home, while approval and judgment stay with people. We are still on our way there. Today our agents start with routine work and carry it through the night.
 
 So companies keep running even with fewer people.
 
